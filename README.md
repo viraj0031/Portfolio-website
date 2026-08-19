@@ -44,7 +44,7 @@ This portfolio website serves as my personal online presence where I showcase:
 
 Visit the live project here:
 
-virajbhambure.netlify.app
+https://virajbhambure.netlify.app/
 
 
 ## 👨‍💻 Author
